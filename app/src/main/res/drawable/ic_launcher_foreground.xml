@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 番茄图标：红色圆身 + 绿色叶子，纯 vector，无二进制图片 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 番茄身体 -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M54,88 C36,88 24,74 24,58 C24,44 34,34 46,32 L62,32 C74,34 84,44 84,58 C84,74 72,88 54,88 Z" />
+    <!-- 高光 -->
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M38,48 C36,54 37,61 40,66 C36,62 34,54 36,47 C37,44 39,45 38,48 Z" />
+    <!-- 叶子 -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M54,34 C50,26 42,22 34,24 C38,30 44,34 50,35 C48,29 50,23 54,19 C58,23 60,29 58,35 C64,34 70,30 74,24 C66,22 58,26 54,34 Z" />
+    <!-- 茎 -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M52,20 L56,20 L55,32 L53,32 Z" />
+</vector>

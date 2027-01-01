@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tomato_red">#E53935</color>
+    <color name="tomato_dark">#B71C1C</color>
+    <color name="leaf_green">#43A047</color>
+    <color name="background">#FFF8F0</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="ic_launcher_background">#FFF3E0</color>
+</resources>

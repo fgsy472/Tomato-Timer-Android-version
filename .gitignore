@@ -1,0 +1,11 @@
+*.iml
+.gradle/
+local.properties
+/build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+# 编译产物不进 git 仓库，APK 通过 GitHub Releases 发布（见 .github/workflows/build.yml）
+*.apk
+*.aab

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">番茄钟</string>
+    <string name="phase_work">专注</string>
+    <string name="phase_short_break">短休</string>
+    <string name="phase_long_break">长休</string>
+    <string name="start">开始</string>
+    <string name="pause">暂停</string>
+    <string name="resume">继续</string>
+    <string name="skip">跳过</string>
+    <string name="reset">重置</string>
+    <string name="apply_settings">应用设置</string>
+    <string name="task_hint">任务名称（可选），如：写代码</string>
+    <string name="work_minutes">专注（分钟）</string>
+    <string name="short_minutes">短休（分钟）</string>
+    <string name="long_minutes">长休（分钟）</string>
+    <string name="settings_title">时长设置</string>
+    <string name="settings_invalid">时长需为 1–600 的整数</string>
+    <string name="settings_applied">设置已应用</string>
+    <string name="stats_format">今日：完成 %1$d 个番茄 · 专注 %2$d 分钟\n总计：完成 %3$d 个番茄 · 专注 %4$d 分钟 · 跳过 %5$d 次</string>
+    <string name="notification_channel_name">番茄钟提醒</string>
+    <string name="notification_channel_desc">专注/休息阶段结束时提醒</string>
+</resources>
